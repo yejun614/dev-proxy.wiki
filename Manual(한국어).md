@@ -14,7 +14,7 @@
 - [v2 release](https://github.com/yejun614/dev-proxy/releases/tag/v2.0.0)
 - 자신의 환경(운영체제)에 맞는 프로그램을 다운로드 합니다.
 - Windows 환경의 경우 프로그램의 파일 확장명으로 `.exe`를 추가해 주세요.
-- Unix/Linux 환경의 실행 권한을 추가해 주세요. (`chmod +x ./dev-proxy`)
+- Unix/Linux 환경의 경우 프로그램에 실행 권한을 추가해 주세요. (`chmod +x ./dev-proxy`)
 - 프로그램을 실행합니다.
 
 ## 관리용 페이지 접속
